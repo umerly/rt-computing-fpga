@@ -1,0 +1,1 @@
+{'43C00000': ['dma', 'axi', '32', 'D:\\HDL\\ip_repo\\axi_dma_bridge'], '83C10000': ['regs', 'reg', '16', 'D:\\HDL\\ip_repo\\sbus_rtc_lib'], '8AA00000': ['ram', 'ram', '16', 'D:\\HDL\\ip_repo\\myip_1.0']}

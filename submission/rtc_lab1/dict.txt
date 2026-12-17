@@ -1,0 +1,1 @@
+{'apples': 100, 'bananas': 70, 'oranges': 110}
